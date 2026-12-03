@@ -18,7 +18,8 @@ Text classification and clustering of Amazon product reviews using Python and sc
 - Clustering: cosine silhouette score of 0.64. The clusters only partly match the true categories (Adjusted Rand Index of 0.12), and music/CD reviews separated most cleanly.
 
 ## Files
-- `Billy_McKittrick_Final_Project_Code.ipynb`: full code and outputs
-- `Billy_McKittrick_Final_Project_Report.pdf`: written report
+- `Amazon_Code.ipynb`: full code and outputs
+- `Amazon_Report.pdf`: written report
+- `predictions.csv`: model predictions on the 4,500 test reviews
 
 The dataset is not included.
